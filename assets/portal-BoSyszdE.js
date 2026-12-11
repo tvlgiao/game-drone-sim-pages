@@ -1,0 +1,1 @@
+function e(e){return e===`playgama`||e===`gd`||e===`gamemonetize`||e===`y8`||e===`gamepix`}function t(e){return e!==`playgama`&&e!==`generic`&&e!==`gamemonetize`&&e!==`y8`&&e!==`gamepix`}function n(e){return e===`gamemonetize`||e===`y8`}export{n,t as r,e as t};

@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-_cgut6VS.js","./main-D4LDQ4CA.js","./xr-mzg7T405.js","./xr-BafRVQBc.css","./three.core-C3afV0gQ.js","./prewarm-Co6rUibn.js","./textures-Cva_WHCm.js","./portal-BoSyszdE.js","./BufferGeometryUtils-0zzn1J-n.js","./layout-QPMNxrJy.js","./deadlines-gVaijR30.js","./main-Dy5xz-EE.css"])))=>i.map(i=>d[i]);
+import{Qn as e,Xn as t}from"./main-D4LDQ4CA.js";var n=e(`Dialog`,{web:()=>t(()=>import(`./web-_cgut6VS.js`).then(e=>new e.DialogWeb),__vite__mapDeps([0,1,2,3,4,5,6,7,8,9,10,11]),import.meta.url)});export{n as Dialog};
